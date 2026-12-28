@@ -1,9 +1,8 @@
 # Bí mật, không đưa lên repo
 *.env
 *credential*
-*token*
+*-token*.txt
 *secret*
 *.key
 settings.local.json
 .credentials*
-auth*
