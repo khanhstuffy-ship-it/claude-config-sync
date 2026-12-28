@@ -1,0 +1,2 @@
+- [Save-tokens always on](save-tokens-always-on.md) — compressed narration by default in chat and code; code/commits stay normal; "stop" to exit
+- [Installed tools use by default](installed-tools-use-by-default.md) — use installed skills/plugins (save-tokens, graphify, code-review-graph, ecc, etc.) in all chats; no caveman with save-tokens
